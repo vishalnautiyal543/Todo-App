@@ -1,0 +1,42 @@
+/* todoCards css */
+
+.todos{
+    height: 78%;
+    overflow-y: scroll;
+    scrollbar-width: none;
+}
+
+/* todoCard css */
+
+.todo_con{
+    background: rgb(7, 7, 50);
+    width: 100%;
+    height: auto;
+    display: flex;
+    margin: 10px 0;
+    padding: 7px 5px;
+    border: 1px solid white;
+    font-family:'poppins',sans-serif;
+    font-size: 14px;
+}
+
+.todo_con .content{
+    width: 80%;
+    color: white;
+    text-align: left;
+    padding: 8px 8px;
+}
+
+.todo_con .btns{
+    display: flex;
+    gap: 10px;
+    font-size: 22px;
+    cursor: pointer;
+    align-items: center;
+}
+
+
+.todo_con .btns .edit,.delete{
+    color: white;
+
+}
